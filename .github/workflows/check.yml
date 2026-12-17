@@ -22,7 +22,7 @@ jobs:
       verdict: ${{ steps.v.outputs.verdict }}
     env:
       ENVNAME: ${{ inputs.env }}
-      RETRIES: ${{ inputes.retries }}
+      RETRIES: ${{ inputs.retries }}
       KEY: ${{ secrets.API_KEY }}
     steps:
       - id: v
