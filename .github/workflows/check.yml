@@ -3,11 +3,11 @@ on:
   workflow_call:
     inputs:
       env:
-      required: true
-      type: string
-    retries:
-      type: number
-      default: 1
+        required: true
+        type: string
+      retries:
+        type: number
+        default: 1
   secrets:
     API_KEY:
       required: true
