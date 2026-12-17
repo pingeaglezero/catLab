@@ -1,6 +1,6 @@
 name: Caller
 on:
-  workflow dispatch:
+  workflow_dispatch:
     inputs:
       target:
         description: Environment
