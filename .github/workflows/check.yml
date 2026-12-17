@@ -8,12 +8,12 @@ on:
       retries:
         type: number
         default: 1
-  secrets:
-    API_KEY:
-      required: true
-  outputs:
-    verdict:
-      value: ${{ jobs.check.outputs.verdict }}
+    secrets:
+      API_KEY:
+        required: true
+    outputs:
+      verdict:
+        value: ${{ jobs.check.outputs.verdict }}
 
 jobs:
   check:
